@@ -3,6 +3,28 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.2
+**2017-Apr-25**
+
+Summary item and ux improvements
+
+*Details:*
+
+Across the board polish
+- Implements summaries
+- Adds master overlay to report loading, success and failure
+- No longer processes disabled items
+- Adds drag grips on nodes
+- Changes selection behaviour
+- Removes cog button
+- Selects summary after drop
+- Selects first main task after scene analysis
+- improved log feedback
+- adds WIP context switching from summary.
+- lifted project ctx restriction - now only restricts site contexts
+- Non-root items no longer show the link dropdowns.
+
+
 # v0.2.1
 **2017-Apr-21**
 
@@ -75,6 +97,8 @@ Refactor and cleanup.
 
 # v0.0.1
 Placeholder Release.
+
+
 
 
 
