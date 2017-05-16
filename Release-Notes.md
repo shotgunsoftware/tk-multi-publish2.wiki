@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.5
+**2017-May-16**
+
+latest UI tweaks and workflow updates
+
 # v0.2.4
 **2017-Apr-25**
 
@@ -107,6 +112,8 @@ Refactor and cleanup.
 
 # v0.0.1
 Placeholder Release.
+
+
 
 
 
