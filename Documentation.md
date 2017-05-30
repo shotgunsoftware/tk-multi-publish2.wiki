@@ -1,1 +1,1 @@
-Docs coming soon!
+Full documentation for the Publisher can be found [here](https://support.shotgunsoftware.com/hc/en-us/articles/115000068574-Integrations-User-Guide#The%20Publisher)!
