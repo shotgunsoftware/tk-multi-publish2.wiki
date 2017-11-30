@@ -16,7 +16,24 @@ Updates mobu item type in base collector
 # v2.0.0
 **2017-Nov-15**
 
-Updated for toolkit classic workflows. Base hooks now live with the app and have been refactored to work with templates.
+Features:
+* Support for template-based workflows
+    * base publish plugin now allows work & publish templates to be 
+      defined in item properties. will handle copy from work to publish
+      location at publish time. 
+    * if no templates defined, fall back to path_info hook logic
+* Custom UI for publish plugins
+    * adds new methods that can be implemented by publish plugins to display
+      custom UI for publish settings
+* Added checkbox for contexts items (#43771)
+    * allows toggling of all items under publish context
+* Validation warning/errors available via item tooltips (#42764)
+* Ability to open the log view from the summary overlay post publish (#42849)
+
+Bug Fixes:
+* Drag/drop disallowed for sub items (#43792)
+* Fixed description inheritance bug (#43896)
+* Fixed `icon_pixmap` bug for items (PR from adriankrupa)
 
 # v1.1.9
 **2017-Jul-31**
