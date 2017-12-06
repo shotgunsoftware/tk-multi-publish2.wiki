@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v2.0.3
-**2017-Dev-06**
+**2017-Dec-06**
 
 Updated metrics logged
 
