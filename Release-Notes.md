@@ -7,9 +7,12 @@ questions about a particular release, don't hesitate to contact our support team
 Bug fixes:
 * Items deleted will no longer show up in the list of items to publish after reloading
 * Version uploads will now use the full filename as the version name. Prior to this, the version number was stripped.
+
 Improvements
+
 * Publish items will now show expand/collapse buttons
 * You can now begin a new publish session without closing the app
+
 New Features
 * Adds two new configuration options:
     * `display_name`: Like publish1, allows for control over the display name of the app
