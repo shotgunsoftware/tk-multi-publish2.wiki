@@ -4,19 +4,16 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v2.0.6
-**2017-Dec-12**
-
-Tweaks to post publish UX
-
-# v2.0.5
-**2017-Dec-08**
-
-QA fix for expand collapse buttons
-
-# v2.0.4
-**2017-Dec-07**
-
-Adds expand and collapse buttons and fixes context edit widget bug
+Bug fixes:
+* Items deleted will no longer show up in the list of items to publish after reloading
+* Version uploads will now use the full filename as the version name. Prior to this, the version number was stripped.
+Improvements
+* Publish items will now show expand/collapse buttons
+* You can now begin a new publish session without closing the app
+New Features
+* Adds two new configuration options:
+    * `display_name`: Like publish1, allows for control over the display name of the app
+    * `display_action_name`: Controls the action display name (the publish button)
 
 # v2.0.3
 **2017-Dec-06**
