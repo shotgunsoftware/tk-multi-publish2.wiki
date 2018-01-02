@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.7
+**2018-Jan-02**
+
+Adds default custom widget for description and sphinx docs for the app
+
 # v2.0.6
 Bug fixes:
 * Items deleted will no longer show up in the list of items to publish after reloading
@@ -118,6 +123,8 @@ Adds browse button to toolbar and dnd screen, 3dsmax fix, fixes scroll bars and 
 **2017-May-17**
 
 First Release Candidate.
+
+
 
 
 
