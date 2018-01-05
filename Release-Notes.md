@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.9
+**2018-Jan-05**
+
+Updated to use context selection widget from tk-framework-qtwidgets.
+
 # v2.0.8
 **2018-Jan-04**
 
@@ -128,6 +133,8 @@ Adds browse button to toolbar and dnd screen, 3dsmax fix, fixes scroll bars and 
 **2017-May-17**
 
 First Release Candidate.
+
+
 
 
 
