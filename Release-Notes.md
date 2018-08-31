@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.1.7
+**2018-Aug-31**
+
+Add items name in publish completed and finialize complete messages
+
 # v2.1.6
 **2018-May-20**
 
@@ -188,6 +193,8 @@ Adds browse button to toolbar and dnd screen, 3dsmax fix, fixes scroll bars and 
 **2017-May-17**
 
 First Release Candidate.
+
+
 
 
 
