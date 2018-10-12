@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.2.0
+**2018-Aug-22**
+
+Introduces the standalone publish API.
+
+*Details:*
+
+The standalone publish API allows you to do the same operations in a script that you can do with the Toolkit application. As such, you can entirely automate the publish process without any user interaction or use it on a render farm in order to automate the publication of rendered jobs.
+
+To learn more about the api, you can visit [this page](https://developer.shotgunsoftware.com/tk-multi-publish2).
+
 # v2.1.7
 **2018-Aug-31**
 
