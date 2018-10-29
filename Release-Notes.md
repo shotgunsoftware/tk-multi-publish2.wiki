@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v2.2.1
-**2018-Aug-29**
+**2018-Oct-29**
 
 Introduces the standalone publish API.
 
