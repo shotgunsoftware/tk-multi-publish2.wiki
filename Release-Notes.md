@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.3.0
+**2018-Nov-27**
+
+Fixes a serialization bug with templates and introduces the publish_user property on items.
+
+*Details:*
+
+The new `publisher_user` property on publish items can be used to override the user resolution logic from `sgtk.util.register_publish`. One use for this would be on a render farm to register a publish with the user who submitted the job and not the script user running the job.
+
+You can read more about this new property [here](https://github.com/shotgunsoftware/tk-multi-publish2/blob/master/hooks/publish_file.py#L53-L85).
+
 # v2.2.2
 **2018-Nov-5**
 
