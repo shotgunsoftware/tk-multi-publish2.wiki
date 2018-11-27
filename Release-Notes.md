@@ -6,6 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.3.0
 **2018-Nov-27**
 
+Fixes a serialization bug and introduces the publish_user property on items.
+
+# v2.3.0
+**2018-Nov-27**
+
 Fixes a serialization bug with templates and introduces the publish_user property on items.
 
 *Details:*
@@ -225,6 +230,8 @@ Adds browse button to toolbar and dnd screen, 3dsmax fix, fixes scroll bars and 
 **2017-May-17**
 
 First Release Candidate.
+
+
 
 
 
