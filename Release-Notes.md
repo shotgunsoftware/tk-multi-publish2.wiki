@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.3.1
+**2018-Dec-13**
+
+Very minor documentation typo correction.
+
+*Details:*
+
+No functional changes to the app. The only fix is for a typo in the documentation for the base publish plugin.
+
 # v2.3.0
 **2018-Nov-27**
 
