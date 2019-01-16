@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.3.2
+**2019-Jan-16**
+
+Minor styling change for a button to fix an issue in Houdini 17.
+
+*Details:*
+
+Houdini's native stylesheet causes QToolButtons to be given a specific size that is too small in most situations. This change to the publish app sets a minimum size for an affected button so that it maintains a usable width in Houdini 17.
+
 # v2.3.1
 **2018-Dec-13**
 
