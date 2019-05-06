@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.3.4
+**2019-May-6**
+
+Introduces the `publish_fields` and `publish_kwargs` properties on items.
+
+*Details:*
+
+The new `publish_fields` property on publish items can be used to set arbitrary fields, including custom fields on publishes.  The `publish_kwargs` property on publish items can be used to set keyword arguments for the call to `tank.util.register_publish` used to publish the item.
+
+You can read more about these new properties [here](https://github.com/shotgunsoftware/tk-multi-publish2/blob/master/hooks/publish_file.py#L87-L96).
+
 # v2.3.3
 **2019-Mar-14**
 
