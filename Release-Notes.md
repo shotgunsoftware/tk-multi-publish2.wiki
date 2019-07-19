@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.3.5
+**2019-Jul-19**
+
+Now all logging is written to file.
+
+*Details:*
+
+Publish logging is now written to the standard loggers, including log files and console, and not just to the internal publish log console window.
+
+
 # v2.3.4
 **2019-May-6**
 
@@ -259,6 +269,8 @@ Adds browse button to toolbar and dnd screen, 3dsmax fix, fixes scroll bars and 
 **2017-May-17**
 
 First Release Candidate.
+
+
 
 
 
