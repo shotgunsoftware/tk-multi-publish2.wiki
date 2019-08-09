@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.3.7
+**2019-Aug-09**
+
+Reverts the logging change in v2.3.5, and includes the small fix from v2.3.6.
+
+*Details:*
+
+This reverts the logging change in v2.3.5 for the time being due to an unintended side effect. This release is now the first release to include the small VRED-related change to one signal/slot setup in the app. Functionally, this release is the same as v2.3.4 and only contains some behind-the-scenes tweaks.
+
 # v2.3.6
 **2019-Aug-08**
 
