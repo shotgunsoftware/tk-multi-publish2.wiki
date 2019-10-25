@@ -3,6 +3,22 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.3.9
+**2019-Oct-28**
+
+Several bugfixes and new publish types.
+
+*Details*:
+
+- Clicking the `Copy To Clipboard` action in the publisher logs will now copy text selection to the clipboard.
+- Publishing an item under a parent item that uses a file url will now properly create a Published File Dependency entity in Shotgun.
+- Added support for VRED and Alias file formats in the publisher.
+
+# v2.3.8
+**2019-Sept-27**
+
+Adds support for uploading PDF files to Shotgun as reviewable Versions from the standalone publish app.
+
 # v2.3.8
 **2019-Sept-27**
 
