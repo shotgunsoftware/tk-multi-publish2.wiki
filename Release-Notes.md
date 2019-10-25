@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.3.9
 **2019-Oct-28**
 
-Several bugfixes and new publish types.
+Two bugfixes and new publish types.
 
 *Details*:
 
