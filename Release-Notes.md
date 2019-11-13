@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.4.0
+**2019-Nov-13**
+
+Added a configuration option that can force users to assign a task to a publish.
+
+*Details*:
+
+If the `task_required` application setting is set to `True`, the publisher will validate that a task is selected for every item and will enable or disable the `Validate` and `Publish` buttons accordingly.
+
+
 # v2.3.9
 **2019-Oct-28**
 
