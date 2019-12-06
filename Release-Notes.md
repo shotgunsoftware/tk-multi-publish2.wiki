@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.4.1
+**2019-Dec-06**
+
+Fixes a bug for the `Tree.save` method, where it wouldn't throw the correct error if an object in the tree was not serializable.
+
 # v2.4.0
 **2019-Nov-13**
 
