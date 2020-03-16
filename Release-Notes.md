@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.5.0
+**2020-Mar-16**
+
+Adds Python 3 support and a bug fix.
+
+**Details:**
+
+As well as adding Python 3 support, this release also fixes a bug in the Publish API where it would attempt to update the UI even if there was no UI present.
+
 # v2.4.1
 **2019-Dec-06**
 
