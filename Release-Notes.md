@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.5.2
+**2020-Apr-21**
+
+Fixes issues with parent checkboxes
+
+**Details:**
+- When there are checked and unchecked children, the parent is now correctly set to PartiallyChecked
+- When a parent item is partially checked, clicking on it selects all the children (this was not working before)
+
 # v2.5.1
 **2020-Apr-15**
 
