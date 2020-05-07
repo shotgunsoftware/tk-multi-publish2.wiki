@@ -22,6 +22,8 @@ Fixes a bug where the UI was being told to update when no UI was present.
 
 Adds Python 3 support and a bug fix.
 
+Updated minimum required core to be 0.19.4
+
 **Details:**
 
 As well as adding Python 3 support, this release also fixes a bug in the Publish API where it would attempt to update the UI even if there was no UI present.
