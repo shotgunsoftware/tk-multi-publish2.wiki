@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.5.3
+**2020-May-29**
+
+Bug fixes and improvements to description inheritance and check states.
+
+**Details:**
+- Fixed a bug so that changing the check state of the items and tasks in the Publish UI now updates the underlying `PublishItem` and `PublishTask` instance check state as well.
+- Bug fix and improvements around description inheritance. Descriptions set in the Publish UI are now inherited by child items no matter what level you set them at. Previously descriptions were only inherited when set in the summary, which was only available when there were more than one root item collected. On top of that, an item only inherits its description if it doesn't have a description set for itself. This means if you specifically set the description on a child item, and then change the parent item's description, the child item's description won't be overridden. There have also been some UI adjustments around this change to make it visually clearer about when an item is inheriting its description.
+
 # v2.5.2
 **2020-Apr-21**
 
