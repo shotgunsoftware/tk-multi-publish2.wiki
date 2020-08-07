@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.5.4
+**2020-Aug-07**
+
+Feature to allow items to be passed to the plugin custom UI methods.
+
+**Details:**
+- Adds a feature, that passes the selected plugin's parent items through to the `get_ui_settings()`, `set_ui_settings()`, and `create_settings_widget()` methods of the plugin hooks. As a result these three methods can now be defined with an additional `items` argument in your plugins, though for backwards compatibility reasons it also works without defining the `items` argument. This change now means custom plugin UIs can make use of knowing the `item.context` and other settings.
+
 # v2.5.3
 **2020-May-29**
 
