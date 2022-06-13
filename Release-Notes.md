@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.6.3
+**2022-Jun-13**
+
+* Add a logger parameter when creating a new manager instance
+* Use get_property() to get the path in case it is stored in the item local properties
+* Updated documentation screenshots
+
 # v2.6.2
 **2022-Mar-28**
 
