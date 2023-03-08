@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.6.5
+**2023-Mar-07**
+
+* Check hidden tree items in Publish dialog
+* Add the ability to specify a thumbnail when publishing using the API
+
 # v2.6.4
 **2023-Jan-04**
 
@@ -404,106 +410,3 @@ Adds browse button to toolbar and dnd screen, 3dsmax fix, fixes scroll bars and 
 **2017-May-17**
 
 First Release Candidate.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
