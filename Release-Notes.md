@@ -8,6 +8,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 * Check hidden tree items in Publish dialog
 * Add the ability to specify a thumbnail when publishing using the API
+* Check hidden tree items on Publish dialog
 
 # v2.6.4
 **2023-Jan-04**
