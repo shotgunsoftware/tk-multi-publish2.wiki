@@ -3,11 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.6.7
+**2023-Jun-13**
+
+* Address Python 3.10 deprecation in collections
+* Prevent AttributeError when a path is missing
+
 # v2.6.6
 **2023-May-23**
 
-* Address Python 3.10 deprecation in collections
-* Prevent AttributeError when path is missing
+_Nothing_ a new empty tag has been created by mistake.
 
 # v2.6.5
 **2023-Mar-07**
