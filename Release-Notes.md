@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.6.8
+**2023-Sep-25**
+
+* Fix select items independently if visible is `False`. This is a revert for an update introduced on v2.6.5 that caused an unwanted side effect of checking sibling publish plugins.
+
 # v2.6.7
 **2023-Jun-13**
 
@@ -19,7 +24,6 @@ _Nothing_ a new empty tag has been created by mistake.
 
 * Check hidden tree items in Publish dialog
 * Add the ability to specify a thumbnail when publishing using the API
-* Check hidden tree items on Publish dialog
 
 # v2.6.4
 **2023-Jan-04**
