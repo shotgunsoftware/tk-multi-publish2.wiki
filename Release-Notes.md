@@ -7,6 +7,10 @@ questions about a particular release, don't hesitate to contact our support team
 **2024-Apr-17**
 
 * Add support for Datetime objects as PublishSetting type
+# v2.8.3
+**2024-Apr-17**
+
+* Add support for Datetime objects as PublishSetting type
 * Allow publishing to templates from Standalone (requires config setting)
 
 # v2.8.2
