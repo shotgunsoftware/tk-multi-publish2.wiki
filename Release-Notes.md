@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.9.0
+2024-Jun-20
+
+* Pyside and Qt4 code cleanup
+* Upload Version plugin now includes .avi files
+* Add tutorial to create new publish plugin (docs)
+
 # v2.8.4
 **2024-Apr-29**
 
