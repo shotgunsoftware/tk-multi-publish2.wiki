@@ -3,13 +3,18 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.10.1
+**2024-Sep-9**
+
+* New build resources yml
+
 # v2.10.0
-2024-Sep-6
+**2024-Sep-6**
 
 * Support publishing ICEM file types in standalone publisher
 
 # v2.9.0
-2024-Jun-20
+**2024-Jun-20**
 
 * Pyside and Qt4 code cleanup
 * Upload Version plugin now includes .avi files
