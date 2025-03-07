@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.10.3
+**2025-Mar-7**
+
+* Add UI option to turn on/off Background Publishing (when supported)
+
 # v2.10.2
 **2025-Feb-5**
 
